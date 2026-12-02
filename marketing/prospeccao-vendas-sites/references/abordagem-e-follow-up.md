@@ -158,6 +158,7 @@ Mesmo quando a pessoa não é o público-alvo, ela costuma indicar alguém. Por 
 - **Instagram**: mensagem mais curta evita cair na caixa de spam.
 - **E-mail**: serve para o mesmo roteiro do WhatsApp e como segundo canal.
 - **Evite**: PDF e apresentação em slides no primeiro contato.
+- **Horário por perfil**: autônomo (manicure, médico, fotógrafo) pode ser chamado das 19h às 20h; CEO e empresa consolidada, só em horário comercial. Detalhes em `qualificacao-e-descoberta.md`.
 
 ## Chegando ao decisor: secretária e recepção
 
@@ -190,17 +191,25 @@ Segundo os palestrantes, muitas secretárias não repassam o recado ao dono (ele
 
 ## Follow-up
 
-Regra dos palestrantes: **só desista quando receber um "não" ou for bloqueado.**
+Regra dos palestrantes: **só desista quando receber um "não" claro ou for bloqueado.** Quem apenas sumiu continua na cadência.
 
-**Por que insistir.** Segundo os slides, 80% das respostas não vêm na primeira mensagem: a pessoa leu, estava no trânsito ou no meio de uma reunião, e esqueceu. As vendas costumam sair entre o 4º e o 6º contato, e há negociação que levou muitos meses.
+**Por que insistir.** Segundo os slides da primeira live, 80% das respostas não vêm na primeira mensagem: a pessoa leu, estava no trânsito ou no meio de uma reunião, e esqueceu. Na aula de 22/08/2026, a referência foi que a conversão costuma acontecer **a partir do 7º contato** (os slides falavam em 4º a 6º). São relatos, não estatística: o recado é que uma ou duas tentativas não bastam.
 
-### Cadência da primeira semana: Dia 1, Dia 3, Dia 7
+### Cadência de 120 dias
 
-| Dia | Função | O que enviar |
+| Dia | Função | O que fazer |
 |---|---|---|
-| Dia 1 | Abordagem | A mensagem GIC (gancho, impacto e chamada leve). |
-| Dia 3 | Contexto | Nada de "E aí, viu minha mensagem?". Mande valor. |
-| Dia 7 | Despedida | Encerre com leveza, deixando a porta aberta. |
+| Dia 1 | Abordagem | Mensagem GIC (gancho, impacto, chamada leve). |
+| Dia 3 | Contexto | Mande valor, nunca "viu minha mensagem?". |
+| Dia 5 | Troca de canal | Foi ignorado duas vezes no WhatsApp? Não mande a terceira: mude para ligação, e-mail ou Instagram. |
+| Dia 7 | Ligação ou nova mensagem | Ligue. Quem não responde mensagem costuma atender o telefone. |
+| Dia 10 | Prova social | Um caso real, um número, um print do nicho dele. |
+| Dia 17 | Novo toque | Traga um fato novo (observação sobre o negócio, prévia, novidade). |
+| Dia 30 | Retomada | Recomece com um motivo novo. |
+| Dia 45, 60 e 90 | Espaçamento progressivo | Um toque por marco, sempre com motivo novo. |
+| Dia 120 | Encerramento | Mensagem de fechamento de ciclo (abaixo). |
+
+Se a primeira semana parecer densa para o seu nicho, junte o Dia 3 e o Dia 5 num único toque (valor + novo canal). Adapte a cadência ao perfil: lead quente (pediu prévia, abriu a proposta) tem ritmo mais curto; lead frio, ritmo mais espaçado.
 
 **Dia 3, contexto:**
 
@@ -208,20 +217,29 @@ Regra dos palestrantes: **só desista quando receber um "não" ou for bloqueado.
 
 Só use esse script se o caso for real e o dado verdadeiro. Sem cliente ou resultado para citar, mande valor de outro tipo: uma observação nova sobre o negócio do lead, um print da busca no Google, ou um trecho da prévia.
 
-**Dia 7, despedida:**
+**Dia 120, encerramento (versão da aula):**
+
+> [Nome], vou encerrar nosso contato por aqui. Gostaria realmente de entender se a nossa solução não faz sentido para você.
+
+**Despedida leve (opcional, para lead de baixa prioridade que nunca respondeu):** pode ser usada mais cedo, por exemplo no Dia 7, quando você prefere liberar a agenda a seguir os 120 dias.
 
 > Oi, [Nome], como não tive retorno, imagino que resolver [Problema] não seja prioridade agora. Vou encerrar meu contato por aqui pra não lotar sua caixa, mas se o cenário mudar, fico à disposição!
 
-### Depois da primeira semana
+### Regras do follow-up
 
-A despedida alivia a pressão e muitas vezes provoca resposta. Se continuar sem resposta, ainda não é um "não": os palestrantes seguem com contatos em +15 e +30 dias, cada um com um motivo novo (observação nova, prévia, caso novo). Combine as duas regras assim: quem disse "não" ou bloqueou sai da lista; quem sumiu volta para a lista de reaquecimento com um novo motivo para falar.
-
-### Boas práticas
-
-- Cada follow-up traz algo novo (uma observação sobre o negócio, um print, uma pergunta), não apenas "e aí, viu minha mensagem?".
-- Pode ser criativo e leve: figurinha, uma imagem estilo "procura-se" com a foto da clínica, humor.
-- Guarde a "cartada" (uma evidência forte, como o print do Google sem o lead no top 10) para quando a pessoa disser que não tem interesse, depois de uns dias de contexto.
+- **Varie o canal.** Ignorado duas vezes no mesmo canal, mude.
+- **Nunca mande "oi, tudo bem? conseguiu ver a proposta?".** Passa amadorismo e afasta. Traga sempre um fato novo: um caso, um número, uma prova social.
+- **Ligação funciona.** Quem não respondeu à mensagem costuma responder à ligação, até por constrangimento de estar ignorando alguém.
+- **Prévia como isca.** Para um lead que você quer muito, monte uma prévia do site e mande. Ele se imagina com o produto pronto (Bianca relatou ter convertido assim). Ver `previa-e-referencias.md`.
+- **Figurinha quebra o gelo.** Uma figurinha do tipo "você sumiu?" gera resposta porque expõe o silêncio de forma leve. Pode ser criativo: humor, imagem de "procura-se".
+- **Não deixe esfriar.** Lead frio é lead que vai ser fechado por um concorrente mais barato.
+- **Guarde a "cartada"** (uma evidência forte, como o print do Google sem o lead no top 10) para quando a pessoa disser que não tem interesse, depois de uns dias de contexto.
+- **Peça ajuda durante a negociação, não depois.** Se o lead visualizou o preço e sumiu, traga o caso para um colega ou mentor *antes* de mandar a mensagem genérica.
 - Follow-up não salva abordagem ruim. Se você só diz "eu faço site, veja meu portfólio", ninguém responde.
+
+### Relacionamento como follow-up passivo
+
+Bianca mantém presença nas redes de todo lead e cliente: curte story, comenta foto, interage no LinkedIn. O efeito é duplo: você não é esquecido e, mesmo que a pessoa não compre, ela sabe para quem indicar quando alguém perguntar. Caso citado: um arquiteto que recebeu contatos por três calls antes de fechar, hoje é cliente recorrente e já indicou 4 leads. Interaja de forma genuína e esporádica (um comentário com conteúdo vale mais que dez curtidas), sem parecer vigilância.
 
 ## Testar e adaptar
 
@@ -247,3 +265,21 @@ Os scripts por canal e a cadência estão acima (vêm dos slides da live). Estes
 
 **LinkedIn, pedido de indicação:**
 > Oi, [nome]! Obrigado por aceitar a conexão. Trabalho ajudando [segmento] a [resultado]. Com quem eu falo sobre isso na [empresa]? Se você conhecer alguém para me indicar, agradeço.
+
+### Variações da aula de 22/08/2026
+
+**Via indicação (só se o cliente realmente indicou ou autorizou):**
+> Oi [nome], tudo bem? Fiz um trabalho para o [cliente], ele lembrou de você e disse que seria interessante conhecer. Olha aqui o que fizemos para ele.
+
+**Via LinkedIn, conexão em comum:**
+> Fiz recentemente um projeto para a [empresa]. Vi que vocês têm conexão aqui no LinkedIn: olha o serviço que entreguei, acredito que possa agregar na sua empresa também.
+
+**Via contabilidade parceira (somente com parceria real e autorização dela):**
+> Oi [nome], tudo bem? Temos uma parceria com a contabilidade [X], da qual você é cliente, e conseguimos uma condição especial em [produto] que, pelo que vi, faz sentido para o momento da sua empresa.
+
+**WhatsApp com número vindo de anúncio no Marketplace:**
+> Oi, boa tarde. Esse é o número do [nome] da [empresa]?
+
+Aguarde a resposta, apresente-se e explique o motivo. Se perguntarem como obteve o número, diga a verdade.
+
+**Retomada com figurinha (lead que sumiu):** mande uma figurinha leve do tipo "você sumiu?" e, na resposta, volte com um fato novo.

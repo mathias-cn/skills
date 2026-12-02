@@ -3,6 +3,7 @@
 ## Sumário
 - Como escolher nichos
 - Nichos citados e por que funcionam
+- Mais nichos da aula de 22/08/2026
 - O que vender além do site
 - Parcerias recorrentes
 - Serviços com IA que também vendem
@@ -35,6 +36,27 @@ Os palestrantes costumam sugerir começar por **negócios de mulheres na área d
 **Escolas particulares e creches particulares**: bom momento antes das férias, quando entram matrículas novas; dá para oferecer site estruturado e tour 360 da escola. Escola pública e prefeitura dependem de licitação e demoram.
 
 **Corretoras de imóveis, clínicas que anunciam promoção, casas de evento**: quem paga por anúncio e leva o cliente a formulário ou WhatsApp sem página. Ofereça landing page que filtra leads antes do WhatsApp.
+
+## Mais nichos da aula de 22/08/2026
+
+| Nicho | Por que | Observação |
+|---|---|---|
+| Escolas e faculdades | Sempre precisam atualizar o site e captar matrícula. | **Timing:** prospecte cerca de 1 mês antes das férias de julho. Em julho estão parados; em março ainda sem senso de urgência. No interior, escolas podem já usar sistemas prontos com site e app inclusos. |
+| Advogados renomados | Anos de mercado, público consolidado, indicam muito entre si. | Respeite as regras de publicidade da OAB no texto do site. |
+| Fotógrafos | O portfólio é o produto; costumam ter parceria com filmmakers e indicar. | |
+| Infoprodutores | Alta recorrência e cross-sell (várias páginas e sistemas para o mesmo cliente). | |
+| E-commerces | Indicam entre si (quem vende roupa conhece quem vende calçado). | |
+| Médicos e clínicas | Nicho que indica muito; uma clínica com 9 profissionais são 9 oportunidades. | Respeite as regras de publicidade do CFM/conselho. |
+| Pilates | Produto de ticket alto, apontado por uma palestrante como um dos melhores nichos. | |
+| Centros de eventos | Cada evento pede uma página de divulgação e venda de ingresso: receita recorrente. | |
+| Frigoríficos e granjas | Processos ainda muito manuais; rastreabilidade (raça, corte, origem) cada vez mais exigida. | Normalmente é **sistema**, não site. |
+| Revendas de trator e locadoras de máquinas agrícolas | Dão acesso a produtores rurais com capacidade de investimento. | A revenda tem a lista de compradores; peça apresentação, não a lista (ver `parcerias-e-indicacoes.md`). |
+| Saneamento básico / água | Empresas antigas com sistemas legados que precisam de reatualização. | Ciclo longo; exige responsabilidade de sistema. |
+| Contabilidades nichadas | Mais como **fonte de leads** do que como cliente final. | Ver `parcerias-e-indicacoes.md`. |
+
+Tática de campo para o interior: meia hora de conversa com o pessoal da agropecuária costuma render os nomes dos produtores mais capitalizados da região.
+
+**Nichos de sistema (frigorífico, granja, saneamento) vendem R$ 20 mil a R$ 30 mil,** mas trazem outra camada de responsabilidade: segurança, LGPD, manutenção e suporte. A recomendação da aula para quem está começando: ficar no site, no máximo agregar gestão de tráfego, e olhar para sistemas como horizonte.
 
 ## O que vender além do site
 

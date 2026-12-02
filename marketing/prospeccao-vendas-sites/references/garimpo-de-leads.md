@@ -8,6 +8,7 @@ Garimpar é filtrar muito material para achar as "pedrinhas de ouro". Não saia 
 - Fonte 2: Google Maps e busca local
 - Fonte 3: Instagram
 - Fonte 4: LinkedIn
+- Fonte 5: Facebook e Marketplace
 - Quem priorizar (score do lead)
 - Sinais de dor a procurar
 - Como achar o decisor
@@ -86,7 +87,13 @@ Como garimpar sem pagar o Sales Navigator:
 1. **Busca por cargo**: digite o cargo na barra principal (por exemplo, "Head Comercial") e filtre por Pessoas, depois Localidade, depois Setor.
 2. **Comentários de influenciadores**: na aba Publicações de quem fala do seu nicho, quem comenta sobre dores do mercado está ativo e com o problema fresco na cabeça.
 
+## Fonte 5: Facebook e Marketplace
+
+Donos de empresas "das antigas" muitas vezes não usam Instagram, mas usam Facebook. Anúncios no Marketplace podem mostrar o telefone da pessoa. Veja as regras de uso e os cuidados (ser verdadeiro sobre a origem do contato, finalidade comercial curta e com saída fácil) em `qualificacao-e-descoberta.md`.
+
 ## Quem priorizar (score do lead)
+
+Há um **filtro de qualificação mais completo** (tempo de mercado, atividade nas redes, ticket, já ter site, porte) em `qualificacao-e-descoberta.md`. Atenção: ele diz que, para tickets maiores, empresa com mais de 1 ano costuma ser melhor que a recém-aberta; use os sinais abaixo e esse filtro juntos conforme o que você vende.
 
 Priorize leads com mais destes sinais:
 
@@ -112,6 +119,7 @@ Anote por lead, porque viram argumento na abordagem e na reunião:
 - **Sócios no CNPJ**: o nome do dono costuma estar no cadastro; confirme no LinkedIn e no Instagram.
 - **LinkedIn**: veja quem é CEO, gerente de operação, controladoria.
 - **Controladoria** cuida de custo e ROI. Se você mostrar retorno positivo, essa área leva a ideia ao CEO.
+- **Empresa maior (acima de ~50 funcionários):** o dono costuma não decidir sobre site; use a aba Pessoas do LinkedIn e fale primeiro com marketing ou comercial (ver `qualificacao-e-descoberta.md`).
 - **Ligação para a empresa** para descobrir o nome de quem decide (ver a seção de secretária em `abordagem-e-follow-up.md`).
 
 ## Organização da lista

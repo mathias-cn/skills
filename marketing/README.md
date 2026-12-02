@@ -6,7 +6,7 @@ Skills voltadas para prospecção, vendas e aquisição de clientes.
 
 | Skill | O que faz |
 |---|---|
-| [`prospeccao-vendas-sites`](prospeccao-vendas-sites/SKILL.md) | Playbook de prospecção e venda de sites e landing pages para pequenos negócios: garimpo de leads, abordagem fria (método GIC), follow-up, prévia, reunião, objeções, preço, nichos e pós-venda. |
+| [`prospeccao-vendas-sites`](prospeccao-vendas-sites/SKILL.md) | Playbook de prospecção e venda de sites e landing pages para pequenos negócios: garimpo e qualificação de leads, abordagem fria (método GIC), follow-up de 120 dias, prévia, reunião, objeções, fechamento, preço, parcerias e indicações, nichos, domínio e pós-venda. |
 
 ## Instalar só este segmento
 
